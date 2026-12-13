@@ -12,6 +12,10 @@ $(call inherit-product, device/oneplus/dodge/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+TARGET_GAPPS_ARCH := arm64
+IS_PHONE := true
+DERPFEST_BUILD_TYPE := COMMUNiTY
+TARGET_SUPPORTS_QUICK_TAP := true
 
 PRODUCT_NAME := lineage_dodge
 PRODUCT_DEVICE := dodge
